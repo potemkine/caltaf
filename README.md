@@ -1,3 +1,3 @@
 # caltaf
 
-C'est super!
+Outil pour synchro calendrier gmail à usage personnel
